@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T09:41:55.088151+00:00",
+  "generatedAt": "2026-12-17T17:53:45.976896+00:00",
   "items": [
     {
       "id": "culina-recipes",
@@ -9,7 +9,7 @@
       "ok": true,
       "bytes": 1377590,
       "sha256": "9e8032cd699e34c37b0b64eabdf1762870d8d790a3a360c3151917860544d1cb",
-      "fetchedAt": "2026-12-17T09:41:55.426019+00:00"
+      "fetchedAt": "2026-12-17T17:53:46.257159+00:00"
     },
     {
       "id": "express-news",
@@ -17,9 +17,9 @@
       "source": "https://ikare63.github.io/lenaic-express/data/actualites.json",
       "mirror": "data/mirror/express-actualites.json",
       "ok": true,
-      "bytes": 260130,
-      "sha256": "b2ef2cfabd098dc84c4f867ea77dee1c6d124e2b328d18693d9d6869fb840712",
-      "fetchedAt": "2026-12-17T09:41:55.598365+00:00"
+      "bytes": 246799,
+      "sha256": "d8658486f570e9860cef4b9f7f5932e97886564a3d0b99333b324716137d16ae",
+      "fetchedAt": "2026-12-17T17:53:46.721235+00:00"
     },
     {
       "id": "express-preferences",
@@ -29,7 +29,7 @@
       "ok": true,
       "bytes": 3533,
       "sha256": "39aff1372194062a14761529319c6cb12704d6c63add5de5f1dd64cbc86ae6ce",
-      "fetchedAt": "2026-12-17T09:41:55.718091+00:00"
+      "fetchedAt": "2026-12-17T17:53:46.880430+00:00"
     },
     {
       "id": "express-sources",
@@ -39,7 +39,7 @@
       "ok": true,
       "bytes": 5414,
       "sha256": "f84813a59b6cb8980652f5040b7ae9685a93837679824361a38868d3298b0560",
-      "fetchedAt": "2026-12-17T09:41:55.815644+00:00"
+      "fetchedAt": "2026-12-17T17:53:46.984307+00:00"
     },
     {
       "id": "express-watches",
@@ -49,7 +49,7 @@
       "ok": true,
       "bytes": 127,
       "sha256": "1887139f2d686619519a3672ddccc1ab137354d7b33edfe1d0a26d272d470c92",
-      "fetchedAt": "2026-12-17T09:41:55.903700+00:00"
+      "fetchedAt": "2026-12-17T17:53:47.233383+00:00"
     }
   ]
 }
